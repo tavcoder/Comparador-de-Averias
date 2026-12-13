@@ -1,0 +1,86 @@
+.upload-section__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.75rem), 1fr));
+    gap: var(--space-6);
+}
+
+.upload-section__column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.upload-section__meta {
+    margin: 0;
+    font-size: var(--fs-xs);
+    color: var(--color-text-muted);
+}
+
+.upload-section__sheet-picker {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin: 0;
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.upload-section__sheet-picker legend {
+    padding: 0 var(--space-2);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-semibold);
+    overflow-wrap: anywhere;
+}
+
+.upload-section__sheet-help {
+    margin: 0;
+    font-size: var(--fs-xs);
+    color: var(--color-text-muted);
+}
+
+.upload-section__sheet-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.upload-section__sheet-option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--fs-sm);
+    overflow-wrap: anywhere;
+}
+
+.upload-section__sheet-default {
+    color: var(--color-text-muted);
+    font-size: var(--fs-xs);
+}
+
+.upload-section__sheet-error {
+    margin: 0;
+    color: var(--color-error);
+    font-size: var(--fs-xs);
+}
+
+.upload-section__sheet-submit {
+    align-self: flex-start;
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary, #fff);
+    font: inherit;
+    cursor: pointer;
+}
+
+.upload-section__sheet-submit:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.upload-section__sheet-submit:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}

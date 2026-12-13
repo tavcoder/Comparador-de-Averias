@@ -1,0 +1,40 @@
+.table__wrapper {
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-sm);
+}
+
+.table th,
+.table td {
+    padding: var(--space-2) var(--space-3);
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.table th {
+    background-color: var(--color-background-alt);
+    font-weight: var(--fw-semibold);
+    color: var(--color-text-muted);
+}
+
+.table tbody tr:hover {
+    background-color: var(--color-primary-soft);
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table__empty {
+    padding: var(--space-4);
+    text-align: center;
+    color: var(--color-text-muted);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+}

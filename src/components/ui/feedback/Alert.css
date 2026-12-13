@@ -1,0 +1,12 @@
+.user-feedback__alert {
+    margin: 0;
+    font-size: var(--fs-xs);
+}
+
+.user-feedback__alert--alert {
+    color: var(--color-error);
+}
+
+.user-feedback__alert--info {
+    color: var(--color-text-muted);
+}
